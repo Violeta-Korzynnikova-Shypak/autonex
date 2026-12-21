@@ -1,0 +1,104 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #020617;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h1 {
+    color: #2dd4bf;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #2dd4bf;
+}
+
+.hero {
+    background-color: #172554;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-top: 0;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 20px auto 30px;
+}
+
+.boton {
+    display: inline-block;
+    background-color: #2dd4bf;
+    color: #0f172a;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contenido {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.contenido h2 {
+    color: #2dd4bf;
+}
+
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.tarjeta {
+    flex: 1 1 220px;
+    background-color: #1e293b;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.tarjeta h3 {
+    color: #2dd4bf;
+}
+
+footer {
+    background-color: #020617;
+    text-align: center;
+    padding: 25px;
+}
+
+footer a {
+    color: #2dd4bf;
+}
