@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoNex | Contacto</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>AutoNex</h1>
+        <nav>
+            <a href="../index.html">Inicio</a>
+            <a href="producto.html">Producto</a>
+            <a href="startup.html">Startup</a>
+            <a href="equipo.html">Equipo</a>
+            <a href="blog.html">Blog</a>
+            <a href="socios.html">Socios</a>
+            <a href="contacto.html">Contacto</a>
+            <a href="legal.html">FAQ y legal</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Contacta con nosotros</h2>
+            <p>¿Tienes alguna pregunta sobre AutoNex Drive?</p>
+        </section>
+
+        <section class="contenido">
+            <h2>Formulario de contacto</h2>
+
+            <form id="formulario" novalidate>
+
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="asunto">Asunto:</label>
+                <input type="text" id="asunto" name="asunto" required>
+
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+
+                <button class="boton" type="submit">Enviar mensaje</button>
+
+                <p id="resultado" role="status"></p>
+
+            </form>
+
+            <p>Este formulario es una demostración académica. Los datos no se envían ni se almacenan en ningún servidor.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>AutoNex | Proyecto académico</p>
+        <a href="legal.html">Aviso legal y privacidad</a>
+    </footer>
+
+    <script>
+        const formulario = document.getElementById("formulario");
+        const resultado = document.getElementById("resultado");
+
+        formulario.addEventListener("submit", function(evento) {
+            evento.preventDefault();
+
+            const nombre = document.getElementById("nombre").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const asunto = document.getElementById("asunto").value.trim();
+            const mensaje = document.getElementById("mensaje").value.trim();
+
+            if (nombre === "" || email === "" || asunto === "" || mensaje === "") {
+                resultado.textContent = "Por favor, completa todos los campos.";
+                resultado.style.color = "#f87171";
+                return;
+            }
+
+            const formatoEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (!formatoEmail.test(email)) {
+                resultado.textContent = "Introduce un correo electrónico válido.";
+                resultado.style.color = "#f87171";
+                return;
+            }
+
+            resultado.textContent = "Formulario validado correctamente. Gracias por contactar con AutoNex.";
+            resultado.style.color = "#2dd4bf";
+
+            formulario.reset();
+        });
+    </script>
+
+</body>
+</html>
