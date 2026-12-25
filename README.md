@@ -102,6 +102,8 @@ Todas las páginas comparten una hoja de estilos CSS para mantener la coherencia
 
 Se han utilizado tarjetas para organizar la información, un menú común para facilitar la navegación y botones para acceder a contenidos relacionados.
 
+Se han utilizado imágenes ilustrativas generadas mediante inteligencia artificial para representar el producto y la actividad de la startup ficticia.
+
 ## 7. Ecosistema y socios
 
 Se han seleccionado cuatro empresas reales relacionadas con la conducción autónoma:
